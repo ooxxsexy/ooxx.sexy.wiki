@@ -8,6 +8,8 @@ OOXX.SEXY - 最新地址发布页 请收藏此页面（重要） 建议狼友Ctr
 
 永久地址：https://ooxx.sexy/
 
+地址发布页：http://gongmasc.com/#/publish
+
 请注意，永久地址一定要加https
 
 邮箱找回：如果以上地址均不可用，请发邮件到 ooxxback@gmail.com 索取最新地址。
